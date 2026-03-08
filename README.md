@@ -6,7 +6,7 @@
 ---
 
 ## 🔗 Live Demo
-[View Website](https://yourusername.github.io/karopitch)
+[View Website](https://awasthianshika263.github.io/KaroStartup)
 
 ---
 
